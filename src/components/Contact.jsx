@@ -3,12 +3,9 @@ import React from "react";
 import "./Contact.css";
 
 const Contact = () => {
-
   const handleSubmit = (e) => {
     e.preventDefault();
-
-    alert("Your appointment request has been submitted!");
-
+    alert("Appointment request submitted!");
     e.target.reset();
   };
 
@@ -17,9 +14,7 @@ const Contact = () => {
 
       <div className="contact-heading">
         <h2>Get In Touch</h2>
-        <p>
-          Book your appointment and experience our beauty services.
-        </p>
+        <p>Book your appointment with us.</p>
       </div>
 
       <div className="contact-container">
@@ -28,20 +23,26 @@ const Contact = () => {
 
           <input
             type="text"
-            placeholder="Your Name"
+            placeholder="Enter Your Full Name"
             required
           />
 
           <input
             type="tel"
-            placeholder="Phone Number"
+            placeholder="Enter Your Phone Number"
             pattern="[0-9]{10}"
             maxLength="10"
             required
           />
 
+          <input
+            type="email"
+            placeholder="Enter Your Email Address"
+            required
+          />
+
           <select defaultValue="" required>
-            <option value="" disabled>Select Service</option>
+            <option value="" disabled>Select Your Service</option>
             <option value="Hair Styling">Hair Styling</option>
             <option value="Skin Care">Skin Care</option>
             <option value="Makeup">Makeup</option>
@@ -52,6 +53,11 @@ const Contact = () => {
             required
           />
 
+          <textarea
+            placeholder="Write Your Message..."
+            rows="4"
+          />
+
           <button type="submit">
             Book Appointment
           </button>
@@ -59,7 +65,6 @@ const Contact = () => {
         </form>
 
         <div className="contact-details">
-
           <div className="contact-item">
             <h3>Our Address</h3>
             <p>Your Salon Address, Kolkata</p>
@@ -79,11 +84,9 @@ const Contact = () => {
             <h3>Working Hours</h3>
             <p>Monday - Saturday: 10 AM - 8 PM</p>
           </div>
-
         </div>
 
       </div>
-
     </section>
   );
 };
